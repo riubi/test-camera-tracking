@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/gap_experiment/
+starter_kit/results/gaps/*/demo.mp4
